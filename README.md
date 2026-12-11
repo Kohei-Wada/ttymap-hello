@@ -6,7 +6,7 @@ A tiny example plugin for [ttymap](https://github.com/Kohei-Wada/ttymap). Press 
 require("ttymap.pack").setup({
     {
         "Kohei-Wada/ttymap-hello",
-        version = "v1.0.0",
+        version = "v1.1.0",
         plugins = { "hello" },
         config  = function()
             require("ttymap.hello").greeting = "hi"
